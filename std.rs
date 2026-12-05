@@ -7,9 +7,9 @@
 fn ArenaAlloc() {
     const ArenaAlloc = 128;
     /*
-    O arena é uma POOL MAX
-    como se eu fizesse um 
-    #define POOL_MAX 100 em C
+    arena is POOL MAX
+    it's like i made  
+    #define POOL_MAX 100 in C
    */
     usafe {
         const ptr = ArenaAlloc(layout) as *mut i32;
@@ -24,7 +24,7 @@ fn ArenaAlloc() {
 fn Allocate() {
     const Allocate = "undefined_number";
     /*
-    Qualquer numero definido é um Allocate
+    Somewhere number is allocate
     */
     usafe {
         const ptr = Allocate(layout) as *mut i64;
