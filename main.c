@@ -1,7 +1,6 @@
 #define POOL_MAX 100
 #define POOL_MIN 1
 
-// Definicao manual de int32_t sem usar stdint.h
 typedef signed int int32_t;
 
 int code(void) {
@@ -9,7 +8,7 @@ int code(void) {
     int err = 1;
 
     if (ls == 0) {
-        (void)err; // evita warning de variavel nao usada
+        (void)err; 
         return 0;
     } else {
         return err;
@@ -39,9 +38,9 @@ typedef struct {
 #define MACHINE_CODE 0
 
 struct {
-    int static_code : 1; // Ocupa exatamente 1 bit
-    int arena : 3;       // Ocupa 3 bits
-    int : 0;             // Forca alinhamento (especial do C)
+    int static_code : 1;
+    int arena : 3;
+    int : 0;             
 } eax;
 
 int32_t add_asm(int32_t a, int32_t b) {
@@ -79,7 +78,6 @@ int32_t add_asm(int32_t a, int32_t b) {
     );
 
 #else
-    // Fallback em C puro caso o compilador nao suporte asm inline nesta arquitetura
     resultado = a + b;
 #endif
 
