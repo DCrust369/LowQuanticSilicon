@@ -1,13 +1,13 @@
 func main() {
 	var types = map[string]string{
-        "int":   "integer", // primeira palavra chave
-		// inteiros de expeicficação
+        "int":   "integer", // the primary keyword
+		// expecify
     	"i8":    "int8",
     	"i16":   "int16",
     	"i32":   "int32",
     	"i64":   "int64",
-        // termina
-    	"class": "classes", // segunda palavra chave
+        // end
+    	"class": "classes", // the second keyword
 		"namespace": "namespaces", // 3
 		"float": "floating", // 4
 		"asm": "assembly", // 5
